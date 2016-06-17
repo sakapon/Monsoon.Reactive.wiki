@@ -7,6 +7,7 @@
 ##Thinning
 Use KLibrary.Reactive.
 - .Thin(TimeSpan interval)
+- .Thin(Filter filter)
 
 ## Smoothing
 - IObservable\<Point\> Smooth(this IObservable\<Point\> source, int cacheCount = 10)
