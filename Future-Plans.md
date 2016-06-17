@@ -1,3 +1,11 @@
 ## Frequency
 - LeapManager class
+  - Use Listener
 - PeriodicLeapManager class
+  - Specifies interval
+
+## Smoothing
+- IObservable<Point> Smooth(this IObservable<Point> source, int cacheCount = 10)
+- IObservable<Point> Smooth(this IObservable<Point> source, TimeSpan interval, int cacheCount = 10)
+
+For Point, Point[], Vector, Vector[].
