@@ -1,6 +1,6 @@
 ## Frequency
 - LeapManager class
-  - Use Listener
+  - Uses Listener
 - PeriodicLeapManager class
   - Specifies interval
 
